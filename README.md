@@ -1,6 +1,8 @@
-# EXP-1
+EXP-1#
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
-
+| **Name:** |Murugesan| **Reg. No.:** |26017871 |
+|---|---|---|---|
+| **Date:** |03/12/26 | **Batch / Section:** |19EE305-26ODJ121| 
 AIM
 
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
